@@ -3,7 +3,8 @@ repos:
     rev: v1.5.0
     hooks:
     -   id: detect-secrets
-        args: [--baseline, .secrets.baseline]
+        # Notebook media outputs (base64 images, audio, video) are skipped: they change on every run.
+        args: [--baseline, .secrets.baseline, --exclude-lines, '^\s*"(image|audio|video)/[^"]+": "|data:(image|audio|video)/[^;]+;base64,']
 -   repo: local
     hooks:
     -   id: moth-api-key
