@@ -5,7 +5,7 @@ __pycache__/
 __marimo__/
 
 # Files the notebooks save when they run
-prism/shader_*.zip
+prism/*.zip
 
 # written by the Tessa notebook's transition cell
 tessa/qcat28_mirror.png
